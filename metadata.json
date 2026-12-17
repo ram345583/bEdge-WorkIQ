@@ -1,0 +1,6 @@
+{
+  "name": "bEdge WorkIQ",
+  "description": "Workforce management, live shift tracking, attendance reporting, device enrollment, and policy governance workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
